@@ -2,7 +2,7 @@
 
 Turns messy supplier files into a clean store catalog.
 
-**Status:** planning, nothing built yet.
+**Status:** in development. Scaffold only.
 
 ## Problem
 Supplier PDFs and photos are inconsistent, so building a catalog takes days.
@@ -14,7 +14,16 @@ Extract product records with a source for every field, check them in code, and p
 
 | Part | Choice |
 |---|---|
-| All | Not chosen yet, decided in `docs/SPEC.md` |
+| Site | Vite, React, TypeScript, Tailwind, static output |
+| Checks | Plain TypeScript, Zod |
+| Tests | Vitest, Playwright |
+| AI | Claude Code CLI, local only, saved runs replayed |
+
+## Commands
+
+Node 24 or newer. `npm ci`, then `npx playwright install chromium` once for page rendering and browser checks (`npm ci` does not fetch browsers).
+
+`npm run dev` (port 4105), `npm run verify` (lint, typecheck, tests, build), `npm run score`.
 
 ## Versioning policy
 [Semantic Versioning](https://semver.org/), with changes in [CHANGELOG.md](CHANGELOG.md).

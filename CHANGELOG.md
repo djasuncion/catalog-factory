@@ -6,3 +6,6 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 - Project folders, rules and brief.
+- Approved V1 spec in `docs/SPEC.md`.
+- Plan, task list and holdout subagent prompts in `tasks/`.
+- Project scaffold with `verify` and `score`.
