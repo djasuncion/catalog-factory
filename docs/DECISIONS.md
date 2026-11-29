@@ -8,3 +8,7 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Holdout check by a second reader: 0 differences, 0 corrections.
 2026-11-29: Holdout merged as d07fa1a before any pipeline, check or prompt code. The builder has seen only file names, sizes and counts. Supplier names still need a person to check trademarks.
 2026-11-29: Dev pages are generated with their own layout code, using data/suppliers.md for names and limits, so nothing is copied from eval/holdout/make/.
+2026-11-29: Product reader pinned to claude-sonnet-5-5.
+2026-11-29: All the spec's isolation flags work together with image input and a JSON schema. The schema adds one tool, StructuredOutput, which only returns the answer.
+2026-11-29: Added --setting-sources "" and --disable-slash-commands. With safe mode alone, user settings still gave the model a server-side advisor. The runner now fails on any other tool, any server tool block, or any second model. A canary file test did not leak.
+2026-11-29: Review fixes: the holdout needs a committed freeze file with matching hashes and a clean tree, and an attempt marker is written before the first call so it cannot be read twice.

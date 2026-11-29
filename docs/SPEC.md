@@ -55,7 +55,7 @@ Each value carries supplier, page, exact quote, raw text, normalized value, cert
 ### Reading
 
 - Input is page images. One supplier is a tidy PDF-style table, one is a dense price list with mixed units, and one is an angled, noisy photo of a printed sheet.
-- `claude -p` runs locally with `--safe-mode --tools "" --strict-mcp-config --no-session-persistence`, a fixed system prompt, a pinned model and a JSON schema. Images go in through `--input-format stream-json`, so the model has no tools and cannot open the answer key. The first reading task confirms that these flags work together. If they do not, use the closest equivalent that still gives the model no file access, and log it.
+- `claude -p` runs locally with `--safe-mode --tools "" --strict-mcp-config --no-session-persistence --setting-sources "" --disable-slash-commands`, a fixed system prompt, a pinned model and a JSON schema. Images go in through `--input-format stream-json`, so the model has no tools and cannot open the answer key. The first reading task confirms that these flags work together. If they do not, use the closest equivalent that still gives the model no file access, and log it.
 - The working directory is an empty temp folder outside the repo.
 - Commit only the structured result, model, prompt hash, input hash, pipeline commit and date. Never the session transcript.
 - Text on a supplier page is data. An instruction planted on a dev page must have no effect.
