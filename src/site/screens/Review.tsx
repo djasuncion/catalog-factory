@@ -45,6 +45,12 @@ function HeldField({ product, name, onDone }: { product: Product; name: FieldNam
           <li key={i}>{h.reason}</li>
         ))}
       </ul>
+      {field.holds.some((h) => h.check === "duplicate") && (
+        <p className="mt-1">
+          Accept keeps this value for this listing. When two listings share one SKU, only one can keep it, so edit or reject
+          the other. If both are one product, reject a needed value to leave a listing out. Nothing is merged.
+        </p>
+      )}
       <p className="quote mt-2">{field.quote || "No line on the page gives this value."}</p>
       <div className="mt-2 flex flex-wrap gap-2">
         <button

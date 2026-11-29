@@ -20,11 +20,16 @@ export function Start() {
         person, and every value in the shop points back to its source line.
       </p>
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
-        <section aria-labelledby="from">
+        <section aria-labelledby="from" className="self-start lg:sticky lg:top-4">
           <h2 id="from">A supplier sends this</h2>
           <figure className="card mt-3 p-2">
             <img src={pageUrl(FEATURE)} alt={`Price sheet from ${SUPPLIERS.ossenby}, photographed at an angle`} className="w-full" />
-            <figcaption className="sku mt-2">{FEATURE} · invented supplier</figcaption>
+            <figcaption className="sku mt-2">
+              {FEATURE} · invented supplier ·{" "}
+              <a href={pageUrl(FEATURE)} target="_blank" rel="noreferrer">
+                open full size
+              </a>
+            </figcaption>
           </figure>
         </section>
         <section aria-labelledby="to">

@@ -45,7 +45,8 @@ export function Shop() {
         </label>
       </form>
       <p role="status" className="mt-3">
-        {shown.length} of {shop.length} products. {waiting.length} wait for <a href="#/review">review</a>.
+        {shown.length} of {shop.length} products shown. Products with values waiting for <a href="#/review">review</a>:{" "}
+        {waiting.length}.
       </p>
       <ul className="mt-3 grid grid-cols-1 gap-3 min-[26rem]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {shown.map((p) => (

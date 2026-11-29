@@ -11,7 +11,7 @@ const LIMITS = [
   "All pages and products are invented and rendered by code. Real supplier files are messier.",
   "The development pages and the checks have the same author, so a development score says little about new pages.",
   "The unseen set was written by a separate AI agent inside this build and is public in the repository. It is a process guard, not secrecy.",
-  "With about 180 unseen fields, one error is about 0.6%. No finer precision is claimed.",
+  "The unseen set is small, so read the counts rather than fine percentages.",
   "The description rule blocks unsupported numbers, units, materials, finishes, categories and listed claims. It cannot catch every possible claim.",
 ];
 

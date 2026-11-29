@@ -43,7 +43,9 @@ test("the start screen shows a supplier page beside its products", async ({ page
   await page.goto("/");
   await expect(page.getByText("Demo. Invented store, suppliers and products.").first()).toBeVisible();
   await expect(page.getByRole("img", { name: /photographed at an angle/ })).toBeVisible();
-  await expect(page.getByRole("region", { name: "The shop gets this" }).getByRole("listitem").first()).toBeVisible();
+  // First view: the supplier page and the top of its first product, with no scrolling.
+  await expect(page.getByRole("img", { name: /photographed at an angle/ })).toBeInViewport();
+  await expect(page.getByRole("region", { name: "The shop gets this" }).getByRole("listitem").first()).toBeInViewport();
   await expect(page.getByText(/Pages were read by claude-/)).toBeVisible();
 });
 
@@ -89,6 +91,15 @@ test("search, filters and a product value's source work by keyboard", async ({ p
   // The utility hook has no material, so it is not published and cannot be found.
   await page.keyboard.type("utility hook");
   await expect(page.getByRole("status").filter({ hasText: "products" })).toContainText("0 of");
+  await search.fill("");
+  const finish = page.getByLabel("Finish");
+  await tabTo(page, finish);
+  await page.keyboard.type("black");
+  await expect(finish).toHaveValue("black");
+  const cards = page.getByRole("main").getByRole("article");
+  await expect(cards.first()).toContainText("black");
+  for (const text of await cards.allInnerTexts()) expect(text).toContain(", black");
+  await finish.selectOption("");
   await search.fill("hinge");
   await page.getByLabel("Category").selectOption("hinge");
   await activate(page, page.getByRole("main").getByRole("link", { name: "Rising hinge" }));

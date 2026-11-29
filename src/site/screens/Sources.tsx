@@ -31,6 +31,12 @@ export function Sources() {
               {supplier} <span className="sku">{file}</span>
             </h2>
             <img src={pageUrl(file)} alt={`Price page ${file} from ${supplier}`} className="card mt-3 w-full" loading="lazy" />
+            <p className="mt-1">
+              <a href={pageUrl(file)} target="_blank" rel="noreferrer">
+                Open {file} full size
+              </a>
+            </p>
+            <p className="sku mt-3 sm:hidden">Scroll the table sideways for every column.</p>
             <div className="scroll-x mt-3" tabIndex={0} role="group" aria-label={`Rows read from ${file}`}>
               <table className="ledger min-w-[40rem]">
                 <thead>
