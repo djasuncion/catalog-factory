@@ -17,14 +17,19 @@
     "score": "tsx scripts/score.ts",
     "pages": "tsx scripts/pages/render.ts",
     "read": "tsx scripts/read.ts",
-    "describe": "tsx scripts/describe.ts"
+    "describe": "tsx scripts/describe.ts",
+    "e2e": "playwright test"
   },
   "dependencies": {
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
     "@tailwindcss/vite": "^4.3.5",

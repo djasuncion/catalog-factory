@@ -2,7 +2,7 @@
 
 Turns messy supplier files into a clean store catalog.
 
-**Status:** in development. Scaffold only.
+**Status:** in development. Built and scored on the development pages; the unseen pages are not scored yet.
 
 ## Problem
 Supplier PDFs and photos are inconsistent, so building a catalog takes days.
@@ -23,7 +23,7 @@ Extract product records with a source for every field, check them in code, and p
 
 Node 24 or newer. `npm ci`, then `npx playwright install chromium` once for page rendering and browser checks (`npm ci` does not fetch browsers).
 
-`npm run dev` (port 4105), `npm run verify` (lint, typecheck, tests, build), `npm run score`.
+`npm run dev` (port 4105), `npm run verify` (lint, typecheck, tests, build), `npm run score` (scores saved runs, no AI), `npm run e2e` (browser checks, local). AI steps run only on this machine through Claude Code: `npm run read -- dev`, `npm run describe -- dev`.
 
 ## Versioning policy
 [Semantic Versioning](https://semver.org/), with changes in [CHANGELOG.md](CHANGELOG.md).

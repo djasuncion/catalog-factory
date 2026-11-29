@@ -1,0 +1,9 @@
+{
+  "note": "Recorded demo decisions made by the builder, so the shop starts with a few review items already settled.",
+  "date": "2026-11-29",
+  "decisions": [
+    { "productId": "quillmarsh-3-r5", "field": "unitPrice", "action": "accept" },
+    { "productId": "quillmarsh-4-r5", "field": "size", "action": "edit", "value": "50 x 50 mm" },
+    { "productId": "ossenby-3-r2", "field": "loadRating", "action": "reject" }
+  ]
+}

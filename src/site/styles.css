@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@import "@fontsource/fraunces/latin-600.css";
+@import "@fontsource/fraunces/latin-900.css";
+@import "@fontsource/ibm-plex-sans/latin-400.css";
+@import "@fontsource/ibm-plex-sans/latin-600.css";
+@import "@fontsource/ibm-plex-mono/latin-400.css";
+
+/* A printed hardware catalog: warm paper, ink, one accent. */
+:root {
+  --paper: #f2ebdd;
+  --paper-raised: #faf6ec;
+  --ink: #201b14;
+  --ink-soft: #574d3f;
+  --rule: #c9bda5;
+  --accent: #a3391a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-soft: var(--ink-soft);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+  h1 { font-size: clamp(2rem, 6vw, 3.4rem); font-weight: 900; }
+  h2 { font-size: 1.5rem; }
+  h3 { font-size: 1.15rem; }
+  a { text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+}
+
+@layer components {
+  .page { max-width: 74rem; margin-inline: auto; padding-inline: 1rem; }
+  .eyebrow { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+  .card { background: var(--paper-raised); border: 1px solid var(--rule); }
+  .sku { font-family: var(--font-mono); font-size: 0.8rem; color: var(--ink-soft); }
+  .tag { display: inline-block; border: 1px solid currentColor; padding: 0 0.4rem; font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: var(--accent); }
+  .button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1rem; border: 1.5px solid var(--ink); background: transparent; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .button:hover { background: var(--ink); color: var(--paper); }
+  .button-primary { background: var(--ink); color: var(--paper); }
+  .button-primary:hover { background: var(--accent); border-color: var(--accent); color: var(--paper-raised); }
+  .button:disabled { opacity: 0.45; cursor: not-allowed; background: transparent; color: var(--ink); }
+  .input { min-height: 2.75rem; padding: 0 0.75rem; border: 1.5px solid var(--ink); background: var(--paper-raised); width: 100%; }
+  .ledger { width: 100%; border-collapse: collapse; }
+  .ledger th, .ledger td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--rule); }
+  .ledger thead th { border-bottom: 2px solid var(--ink); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; }
+  .scroll-x { overflow-x: auto; position: relative; }
+  .quote { font-family: var(--font-mono); font-size: 0.82rem; background: var(--paper); border-left: 4px solid var(--accent); padding: 0.6rem 0.75rem; overflow-wrap: anywhere; }
+  .value-button { text-align: left; text-decoration: underline dotted; text-underline-offset: 4px; cursor: pointer; min-height: 1.75rem; }
+  .value-button:hover { color: var(--accent); }
+  .drawing { width: 100%; height: auto; color: var(--ink); }
+  dialog.sheet { width: min(60rem, calc(100vw - 1.5rem)); max-height: calc(100vh - 1.5rem); margin: auto; padding: 0; border: 2px solid var(--ink); background: var(--paper-raised); color: var(--ink); }
+  dialog.sheet::backdrop { background: rgb(32 27 20 / 0.65); }
+}

@@ -23,6 +23,7 @@ export const REQUIRED_FROZEN = [
   "src/pipeline/holdoutGate.ts",
   "src/pipeline/readPrompt.ts",
   "src/pipeline/run.ts",
+  "src/pipeline/savedScores.ts",
   "src/pipeline/scoreSet.ts",
 ];
 
