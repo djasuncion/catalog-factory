@@ -16,7 +16,8 @@
     "verify": "npm run lint && npm run typecheck && npm test && npm run build",
     "score": "tsx scripts/score.ts",
     "pages": "tsx scripts/pages/render.ts",
-    "read": "tsx scripts/read.ts"
+    "read": "tsx scripts/read.ts",
+    "describe": "tsx scripts/describe.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

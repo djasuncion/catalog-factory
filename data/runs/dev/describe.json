@@ -1,0 +1,576 @@
+{
+  "set": "dev",
+  "model": "claude-sonnet-5-5",
+  "promptHash": "72f0fe169ada6075fe9ebc54c2d953ea6bb7ab1880dd53985ad5538d60c52366",
+  "pipelineCommit": "9825c7514047a178d6041fcb33eed40f2c60fb5b",
+  "date": "2026-11-29",
+  "products": [
+    {
+      "id": "ossenby-3-r1",
+      "inputHash": "c6e8fcc56d4d776a0983182186f76e8c640178510a933274b8c16c8eea2ade19",
+      "sentences": [
+        {
+          "text": "Rising hinge in steel with a zinc finish, size 100 x 75 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 30 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ossenby-3-r2",
+      "inputHash": "4cd1a163a7b1e1fcf497addab4fa1cdef7acc0915466158c16e1d6aa85a4b2fa",
+      "sentences": [
+        {
+          "text": "Parliament hinge in brass with a polished finish, size 102 x 152 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2.",
+          "fields": [
+            "packQuantity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ossenby-3-r5",
+      "inputHash": "c63da29e49e24a388c8afc5d05aed0131dd49af6aec735e78820f2ffeb4e4b58",
+      "sentences": [
+        {
+          "text": "Bag hook in brass with a satin finish, size 65 x 35 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 6 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ossenby-3-r6",
+      "inputHash": "ab6382104502fffabc9e28e8ee6320c97f87b1575618f1ce4b5a396bdf400e1b",
+      "sentences": [
+        {
+          "text": "Arch handle in steel with a black finish, size 140 x 28 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1 and load rating is 22 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ossenby-3-r7",
+      "inputHash": "4eda638c5c40aae1bfe821a54e99c04f0936951c865bcd6545a2fc40b8ff1a65",
+      "sentences": [
+        {
+          "text": "T bar handle in stainless steel with a satin finish, size 192 x 35 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1 and load rating is 28 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ossenby-4-r1",
+      "inputHash": "b5300d91c4e36d4e6aa6205606980e685de339cba8fd9cd6bf9e26cf0bb464ad",
+      "sentences": [
+        {
+          "text": "Heavy bracket in steel with a grey finish, size 350 x 230 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 120 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ossenby-4-r4",
+      "inputHash": "28bd1954afcf3e0f3286460887c3a274d7f779a71940441d559c9d3db2641988",
+      "sentences": [
+        {
+          "text": "Spring hinge in steel with a brass plated finish, size 89 x 89 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 24 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-3-r1",
+      "inputHash": "65268cc939eb3c1de3c3c11d1d9f91956bda94685953ad355c8834add58a5003",
+      "sentences": [
+        {
+          "text": "Cabinet butt hinge in brass with a polished finish, size 50 x 38 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 8 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-3-r2",
+      "inputHash": "178593bac42d3152541ed1f08de9776be8c61b60052af30d38436a41d7c2ae75",
+      "sentences": [
+        {
+          "text": "Loose pin hinge in steel with a zinc finish, size 76 x 64 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 20 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-3-r3",
+      "inputHash": "970abb9efa1ed2f16656fb436034cc609ddaac3f8a5c0409fabb672239db46a0",
+      "sentences": [
+        {
+          "text": "Double coat hook in cast iron with a black finish, size 95 x 70 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1 and load rating is 10 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-3-r4",
+      "inputHash": "3064f92de035935cc73ea4fb51da4bc308875ae61e500f07a258052c51d5e35a",
+      "sentences": [
+        {
+          "text": "Robe hook in zinc alloy with a chrome finish, size 45 x 40 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2.",
+          "fields": [
+            "packQuantity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-3-r6",
+      "inputHash": "b194b4b8cf5bd7aed484ae0b39f44c2c583123cb95324e0786f731e7dbf14fd1",
+      "sentences": [
+        {
+          "text": "Cup pull in brass with an antique finish, size 90 x 35 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 15 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-3-r7",
+      "inputHash": "8d7bb1399c59941267e280558cda8a4c9b894fdf3a5c8a2d2641859f2538e147",
+      "sentences": [
+        {
+          "text": "Shelf bracket in steel with a white finish, size 200 x 150 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 30 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-4-r1",
+      "inputHash": "227f21b3f4bc77536ec9eb96a4e0421c30baede4e383c3a2af9443a379e82f61",
+      "sentences": [
+        {
+          "text": "Folding bracket in steel with a black finish, size 300 x 160 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 60 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-4-r4",
+      "inputHash": "ec5102ea6096650a49adc58a889b30be415ae943b03115c459f218b3fadf128d",
+      "sentences": [
+        {
+          "text": "Bar handle in aluminum with a satin finish, size 160 x 30 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1 and load rating is 20 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-4-r6",
+      "inputHash": "9af12f4ec86de95e9af6654252cd80ea10ee5835ed370f658e694183aaf0682d",
+      "sentences": [
+        {
+          "text": "Flush hinge in brass, size 40 x 22 mm.",
+          "fields": [
+            "name",
+            "material",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 4 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-3-r1",
+      "inputHash": "f151c27e2f2056c9de5cca1efa2664f3c4110a48da5185d33e3bc68d345ca4c6",
+      "sentences": [
+        {
+          "text": "Butt hinge in steel with a zinc finish, size 76.2 x 50.8 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 16 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-3-r2",
+      "inputHash": "06f5a819319d5835613e012afa83aa210c368617e9961466173161bee3c98b4f",
+      "sentences": [
+        {
+          "text": "Tee hinge in steel with a black finish, size 139.7 x 31.75 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1 and load rating is 25 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-3-r3",
+      "inputHash": "789e9904173f7bfe967fcf132fb030ce1e0d884de59237139f22e150f68c9d25",
+      "sentences": [
+        {
+          "text": "Pivot hinge in brass with a satin finish, size 45 x 20 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 12 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-3-r5",
+      "inputHash": "86f216d1021bb0f64ae275488af74376f28110b238a598b0dd84ba03f3d34125",
+      "sentences": [
+        {
+          "text": "Ceiling hook in steel with a white finish, size 57.15 x 19.05 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 4 and load rating is 15 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-3-r6",
+      "inputHash": "c9a23601f95ffc224832580736f384327805b90ac3dc85726aacc371736a2fd1",
+      "sentences": [
+        {
+          "text": "Gate hook in steel with a zinc finish, size 150 x 12 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1.",
+          "fields": [
+            "packQuantity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-3-r7",
+      "inputHash": "584ecd533225ba4e98d2b8662b5f2a70b5eb7b75b5838d04f312e9104d70d36c",
+      "sentences": [
+        {
+          "text": "Cup hook in brass with a polished finish, size 32 x 14 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 10.",
+          "fields": [
+            "packQuantity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-4-r1",
+      "inputHash": "7e0390a113ef78bf69ec1b345b1e5bbcccf6fe0867065dfcdd6c13df4218a6bf",
+      "sentences": [
+        {
+          "text": "Door pull in stainless steel with a satin finish, size 203.2 x 31.75 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1 and load rating is 40 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-4-r2",
+      "inputHash": "2aedc72e904070cf6a7bbbc209c37e03be10bd00a1a3d5a56f499bc1f2c02576",
+      "sentences": [
+        {
+          "text": "Drop handle in brass with an antique finish, size 75 x 40 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 10 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-4-r4",
+      "inputHash": "973bb7c52d31c813c90a7f3abe97b283c4497b93f929b20fee30ead8ac46387d",
+      "sentences": [
+        {
+          "text": "Angle bracket in steel with a galvanized finish, size 76.2 x 76.2 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 4 and load rating is 35 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-4-r5",
+      "inputHash": "6c56435c5db25ded61b9a435a2a1fec18bfd54d332b4d9b0a484303d5390e58d",
+      "sentences": [
+        {
+          "text": "Joist bracket in steel with a galvanized finish, size 180 x 48 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1 and load rating is 90 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    }
+  ]
+}

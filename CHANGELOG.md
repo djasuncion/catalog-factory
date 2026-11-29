@@ -18,3 +18,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Publish rule and review decisions.
 - `npm run score` scores saved runs against the answer keys.
 - First saved dev run, checked by tests.
+- Product descriptions with a code rule, a template fallback and a saved dev run.

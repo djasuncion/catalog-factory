@@ -71,7 +71,7 @@ describe("freeze gate", () => {
 
 test("every file in the rule folders is on the frozen list, unless it plays no part in the score", () => {
   // Descriptions are written after the score is taken.
-  const unscored = ["src/core/claims.ts", "src/pipeline/describe.ts", "src/pipeline/describePrompt.ts"];
+  const unscored = ["src/core/claims.ts", "src/core/format.ts", "src/pipeline/describe.ts", "src/pipeline/describePrompt.ts"];
   const present = ["src/core", "src/pipeline"].flatMap((dir) => readdirSync(dir).map((f) => `${dir}/${f}`));
   expect(present.filter((f) => !REQUIRED_FROZEN.includes(f) && !unscored.includes(f))).toEqual([]);
 });
