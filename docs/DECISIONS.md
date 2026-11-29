@@ -26,3 +26,5 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Tasks 12 to 17 ship as one pull request, to save usage. They share one store and test file, so splitting them would add reviews without making any safer.
 2026-11-29: No shadcn/ui components. Native buttons, inputs, selects and the dialog element styled with Tailwind cover every control, with built-in keyboard support. This differs from the stack in the spec.
 2026-11-29: The site imports the saved runs directly instead of a generated data file, so it cannot go stale. It imports no answer key. Report numbers come from data/runs/scores.json, which `npm run score` fails on if it differs from what it computes.
+2026-11-29: Before the holdout run, `npm run score` checks that the holdout key parses, has the required counts and names existing pages, and reports only pass or fail. It passed. Without this, a format mistake would only show after the single read, when the format is frozen.
+2026-11-29: Rules frozen in data/freeze.json before the holdout run: reader prompt hash and the files that decide reading, publishing and scoring.

@@ -1,0 +1,21 @@
+{
+  "readPromptHash": "9cba8ead98e9874f28ac34a6e648c8c0ee9d7c186a10fcc781d9666f3aa06df0",
+  "files": {
+    "scripts/read.ts": "bbd98a597e78d3900dfbb8ad6826f0c179f65991bc68d96dcb97b6c77f940e40",
+    "scripts/score.ts": "079ac283163b98e9828aeccfb796cdb334ba6d52cd45b350fb566e98a7a95cb8",
+    "src/core/checks.ts": "868a6652556ce0466ecca17b67af1e7c0a8b3b04d139a1b3fd8a0781f9f31c25",
+    "src/core/cross.ts": "5bcdf51ac75a1c882d52bec2516b4f4e491473be0e960ba8b0b2a893e48c9531",
+    "src/core/key.ts": "ed662354fd6d686cf5cf907e81660da6cb3fba08100846f1740b67b982678702",
+    "src/core/limits.ts": "9c1fbcc411695e06ae7a1633d9181e8d280677b64f1e504d12f34bf424315a27",
+    "src/core/normalize.ts": "b4fabb86a708786f30cfb12eb3a7173a74e39169cba053c6788634ec8ead1d0a",
+    "src/core/pipeline.ts": "e4db63a46f31e581ab96a3118636f1343ab5bc7066eb6a98078b193b3b341bd5",
+    "src/core/schema.ts": "1425e78c475b8b2d7be4bf25e83b68cbe6ea3a1d36146222002505424670371c",
+    "src/core/scoring.ts": "2d3ac6e3fcf3fac32b312abdd77ee0a6488f7c59fd68849980781a5da885102c",
+    "src/pipeline/claude.ts": "31ed6048487d50ecda29008d4f46290c637f7436db2995c48420d1092d6566eb",
+    "src/pipeline/holdoutGate.ts": "5be2cf931c04d88176c76f4ec55fd01f62b1bfc620297a1f84cd06429408523a",
+    "src/pipeline/readPrompt.ts": "d6dc232a402dd4700bc7037d1580c2776ad9b366d5ee12ad363acc592d1aa600",
+    "src/pipeline/run.ts": "2eb4bd954831e7f27511a56cbb0d68e6cfd9a7647153dbd485714a4ee68f1a3a",
+    "src/pipeline/savedScores.ts": "f73ce00283ffcd08c2c6b978a87cc46e563b51c6ba709dc7959245367cb63506",
+    "src/pipeline/scoreSet.ts": "2d103e09f640e4e01b893ba626b3eacd9891129b595d66ca01340c41e58c22cc"
+  }
+}

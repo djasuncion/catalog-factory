@@ -106,6 +106,11 @@ describe("reader output", () => {
     expect(ok({ ...row(() => null), color: cell })).toBe(false);
   });
 
+  test("anything the JSON schema allows the model to send in a note is accepted", () => {
+    const note = { quote: " ", skus: [" "], field: null, raw: null };
+    expect(readPageSchema.safeParse({ rows: [], notes: [note] }).success).toBe(true);
+  });
+
   test("notes may state a pack price, but not an unknown field", () => {
     const note = { quote: "QM-0001-A is now $8.50 per pack", skus: ["QM-0001-A"], field: "packPrice", raw: "$8.50" };
     const notesOk = (n: unknown) => readPageSchema.safeParse({ rows: [], notes: [n] }).success;

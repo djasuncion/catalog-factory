@@ -1,4 +1,5 @@
 import { execFileSync } from "node:child_process";
+import { writeFileSync } from "node:fs";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { readPageSchema } from "../src/core/schema";
 import { claimAttempt, freezeFileHash, freezeProblem } from "../src/pipeline/holdoutGate";
@@ -26,10 +27,13 @@ const files = (await readdir(FOLDERS[set])).filter((f) => f.endsWith(".png") && 
 if (!files.length) throw new Error("No page images found");
 
 const schema = readJsonSchema();
+await mkdir(out, { recursive: true });
 const pages: ReadPageRun[] = [];
 for (const file of files) {
   const png = await readFile(`${FOLDERS[set]}/${file}`);
-  const run = await runClaude(READ_MODEL, READ_SYSTEM_PROMPT, schema, userMessage(READ_USER_TEXT, png));
+  // Written as each page finishes, to an ignored file, so no answer is lost if a later step fails.
+  const keep = (stdout: string) => writeFileSync(`${out}/${file}.raw.local`, stdout);
+  const run = await runClaude(READ_MODEL, READ_SYSTEM_PROMPT, schema, userMessage(READ_USER_TEXT, png), keep);
   if (!run.ok) throw new Error(`${file}: ${run.error}`);
   const parsed = readPageSchema.safeParse(run.output);
   if (!parsed.success) throw new Error(`${file}: output does not match the schema`);
@@ -46,7 +50,6 @@ const result: ReadRun = {
   date: today,
   pages,
 };
-await mkdir(out, { recursive: true });
 // A single-page trial is kept apart so it can never pass for a full run.
 const target = only ? `${out}/trial.local` : `${out}/read.json`;
 await writeFile(target, `${JSON.stringify(result, null, 2)}\n`);

@@ -109,7 +109,9 @@ export async function runClaude(
   systemPrompt: string,
   jsonSchema: string,
   input: string,
-  timeoutMs = 300_000,
+  // Receives everything the process printed, even from a failed or timed out run.
+  keep: (stdout: string) => void = () => {},
+  timeoutMs = 600_000,
 ): Promise<RunResult> {
   const args = buildArgs(model, systemPrompt, jsonSchema);
   const cwd = await mkdtemp(join(tmpdir(), "catalog-factory-run-"));
@@ -125,15 +127,23 @@ export async function runClaude(
       child.stderr.setEncoding("utf8").on("data", (d: string) => (err += d));
       child.on("error", reject);
       child.on("close", (code) => {
+        try {
+          keep(out);
+        } catch (e) {
+          console.error(`Could not keep the raw output: ${String(e)}`);
+        }
         if (code === 0) resolve(out);
         else reject(new Error(`claude exited ${code}: ${err.slice(0, 500)}`));
       });
+      // An early exit closes the pipe. The exit code reports the failure, so the write error is ignored.
+      child.stdin.on("error", () => {});
       child.stdin.end(input);
     });
     return parseStream(stdout, model);
   } catch (e) {
     return { ok: false, error: e instanceof Error ? e.message : String(e) };
   } finally {
-    await rm(cwd, { recursive: true, force: true });
+    // A busy temp folder on Windows must not replace a finished result with an error.
+    await rm(cwd, { recursive: true, force: true }).catch(() => {});
   }
 }

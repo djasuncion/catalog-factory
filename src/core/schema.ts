@@ -104,8 +104,8 @@ export const readRowSchema = z.strictObject({
 
 // A printed remark. skus lists the products it names; field and raw are set when it states a value.
 export const readNoteSchema = z.strictObject({
-  quote: text,
-  skus: z.array(text),
+  quote: z.string().min(1),
+  skus: z.array(z.string().min(1)),
   field: z.enum([...FIELD_NAMES, "packPrice"]).nullable(),
   raw: z.string().nullable(),
 });

@@ -74,6 +74,19 @@ describe("score command states", () => {
     expect(report(scoreSet(root, "holdout"))).toBe("holdout: not run");
   });
 
+  test("before the run, a usable holdout key stays silent and a bad one is reported without its contents", () => {
+    put(`eval/holdout/pages/${PAGE}`, "png");
+    put("eval/holdout/key.json", key);
+    expect(report(scoreSet(root, "holdout"))).toBe("holdout: not run");
+    put("eval/holdout/key.json", { products: [{ id: KEY_SECRET }] });
+    expect(report(scoreSet(root, "holdout"))).toBe("holdout: BROKEN. The answer key is malformed");
+    put("eval/holdout/key.json", keyOf(5));
+    expect(report(scoreSet(root, "holdout"))).toContain("does not have the entries");
+    put("eval/holdout/key.json", key);
+    rmSync(join(root, `eval/holdout/pages/${PAGE}`));
+    expect(report(scoreSet(root, "holdout"))).toContain("names a page that does not exist");
+  });
+
   test("an attempt with no run is broken", () => {
     claimAttempt(root, { date: "d" });
     expect(scoreSet(root, "holdout").status).toBe("broken");

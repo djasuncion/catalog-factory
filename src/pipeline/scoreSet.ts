@@ -49,6 +49,18 @@ function holdoutShapeProblem(key: AnswerKey): string | null {
   return ok ? null : "The answer key does not have the entries the spec requires";
 }
 
+// Run before the holdout is read, while the key format can still be fixed. It reports only whether
+// the key is usable, never anything in it.
+function keyReadinessProblem(root: string): string | null {
+  const paths = PATHS.holdout;
+  if (!existsSync(join(root, paths.key))) return null;
+  const key = parseKey(readFileSync(join(root, paths.key), "utf8"));
+  if (!key.ok) return "The answer key is malformed";
+  const files = new Set(readdirSync(join(root, paths.pages)));
+  const known = key.key.products.every((p) => FIELD_NAMES.every((f) => files.has(p.fields[f].page)));
+  return known ? holdoutShapeProblem(key.key) : "The answer key names a page that does not exist";
+}
+
 export function scoreSet(root: string, set: SetName): SetResult {
   if (!existsSync(join(root, PATHS[set].run))) {
     if (set === "holdout" && existsSync(join(root, ATTEMPT_FILE))) {
@@ -56,6 +68,8 @@ export function scoreSet(root: string, set: SetName): SetResult {
     }
     // Reading exists, so the dev run is required from here on.
     if (set === "dev") return { set, status: "broken", error: "The saved dev run is missing" };
+    const problem = keyReadinessProblem(root);
+    if (problem) return { set, status: "broken", error: problem };
     return { set, status: "not run" };
   }
   if (set === "holdout") {

@@ -1,11 +1,15 @@
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { z } from "zod";
 import { readPromptHash, sha256 } from "./run";
 
 export const FREEZE_FILE = "data/freeze.json";
 export const ATTEMPT_FILE = "data/runs/holdout/attempt.json";
+
+// The marker must be committed, never deleted or stashed: a copy of the repo without it could read again.
+const ALREADY_ATTEMPTED =
+  "A holdout attempt is already recorded. Commit the attempt file as it is. Only a crash before any output allows a rerun, and it must be logged";
 
 // Everything that decides what is read, published or counted.
 export const REQUIRED_FROZEN = [
@@ -39,7 +43,8 @@ export function freezeProblem(root: string): string | null {
   } catch {
     return "The holdout runs only after the freeze file is committed";
   }
-  if (git("status", "--porcelain").trim()) return "The working tree has uncommitted changes";
+  if (existsSync(join(root, ATTEMPT_FILE))) return ALREADY_ATTEMPTED;
+  if (git("status", "--porcelain", "--untracked-files=normal").trim()) return "The working tree has uncommitted changes";
   return frozenProblem(root);
 }
 
@@ -79,6 +84,6 @@ export function claimAttempt(root: string, details: Record<string, string>): str
     writeFileSync(file, `${JSON.stringify(details, null, 2)}\n`, { flag: "wx" });
     return null;
   } catch {
-    return "A holdout attempt is already recorded. Only a crash before any output allows a rerun, and it must be logged";
+    return ALREADY_ATTEMPTED;
   }
 }

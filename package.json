@@ -15,6 +15,7 @@
     "test": "vitest run",
     "verify": "npm run lint && npm run typecheck && npm test && npm run build",
     "score": "tsx scripts/score.ts",
+    "freeze": "tsx scripts/freeze.ts",
     "pages": "tsx scripts/pages/render.ts",
     "read": "tsx scripts/read.ts",
     "describe": "tsx scripts/describe.ts",

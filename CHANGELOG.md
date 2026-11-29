@@ -20,3 +20,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - First saved dev run, checked by tests.
 - Product descriptions with a code rule, a template fallback and a saved dev run.
 - The catalog site: start, sources, review desk, shop, product and report screens, with line drawings and browser tests (`npm run e2e`).
+- Frozen reading, checking and scoring rules for the one holdout run.

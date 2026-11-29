@@ -64,6 +64,19 @@ describe("freeze gate", () => {
     expect(freezeProblem(root)).toContain("uncommitted");
   });
 
+  test("stays shut once an attempt is recorded, and says to commit it", () => {
+    freeze();
+    commit();
+    claimAttempt(root, { date: "d" });
+    expect(freezeProblem(root)).toContain("Commit the attempt file");
+  });
+
+  test("a freeze that is only staged does not open it", () => {
+    freeze();
+    git("add", "-A");
+    expect(freezeProblem(root)).toContain("uncommitted");
+  });
+
   test("line endings do not change a hash", () => {
     expect(hashSource("a\r\nb\r\n")).toBe(hashSource("a\nb\n"));
   });
