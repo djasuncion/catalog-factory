@@ -8,7 +8,7 @@ let next = 0;
 function product(changes: Parameters<typeof readRow>[0] = {}, supplier = "quillmarsh"): Product {
   next += 1;
   const row = readRow({ sku: `QM-${1000 + next}-A`, name: `Item ${next} thing`, ...changes });
-  return { id: `p${next}`, supplier, fields: checkRow(row, supplier, "q.png"), packPrice: row.packPrice?.raw ?? null };
+  return { id: `p${next}`, supplier, fields: checkRow(row, supplier, "q.png"), packPrice: row.packPrice?.raw ?? null, secondSize: null };
 }
 const heldBy = (p: Product, check: string) =>
   FIELD_NAMES.filter((f) => p.fields[f].holds.some((h) => h.check === check));

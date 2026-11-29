@@ -33,6 +33,9 @@ export type FieldResult = {
   certainty: "clear" | "unsure";
   status: "accepted" | "held" | "absent";
   holds: Hold[];
+  decidedBy?: "person";
+  // The category whose range warning a person saw when accepting this exact value.
+  rangeAcceptedFor?: string;
 };
 export type RowResult = Record<FieldName, FieldResult>;
 
@@ -133,8 +136,11 @@ function checkPackPrice(row: ReadRow, fields: RowResult): void {
   }
 }
 
+export const secondSizeOf = (row: ReadRow, size: FieldResult): string | null =>
+  row.secondSize?.raw || bracketedSize(size.raw, size.quote);
+
 function checkSecondSize(row: ReadRow, fields: RowResult): void {
-  const printed = row.secondSize?.raw || bracketedSize(fields.size.raw, fields.size.quote);
+  const printed = secondSizeOf(row, fields.size);
   const size = fields.size.value as FieldValues["size"] | null;
   if (!printed || !squash(printed) || size === null) return;
   const second = parseSize(printed);

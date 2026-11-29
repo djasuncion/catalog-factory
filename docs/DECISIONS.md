@@ -13,3 +13,7 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Added --setting-sources "" and --disable-slash-commands. With safe mode alone, user settings still gave the model a server-side advisor. The runner now fails on any other tool, any server tool block, or any second model. A canary file test did not leak.
 2026-11-29: Review fixes: the holdout needs a committed freeze file with matching hashes and a clean tree, and an attempt marker is written before the first call so it cannot be read twice.
 2026-11-29: Second review of the holdout gate found no serious issue. Its minor points are listed under Task 18.
+2026-11-29: A person's edit is parsed and range checked again, and an edited SKU may not collide. Pack price consistency is not required of an edit, since the printed pack price may be the wrong number.
+2026-11-29: Similar names means at least half of the words are shared.
+2026-11-29: Replaces the earlier edit rule: an edit that disagrees with a printed pack price or second size needs the person to confirm it.
+2026-11-29: One SKU under similar names is one product listed twice, so differing values are held as conflicts. Sizes within 1 mm count as the same for duplicates. Different hardware that shares half its name words is still held, because a person deciding is the safe side.

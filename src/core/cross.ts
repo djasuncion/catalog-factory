@@ -2,7 +2,14 @@ import { type FieldResult, PARSERS, type RowResult, hold, sizesAgree } from "./c
 import { parseMoney, squash } from "./normalize";
 import { FIELD_NAMES, type FieldName, type FieldValue } from "./schema";
 
-export type Product = { id: string; supplier: string; fields: RowResult; packPrice: string | null };
+export type Product = {
+  id: string;
+  supplier: string;
+  fields: RowResult;
+  // Printed values used only by checks, including checks on a person's edit.
+  packPrice: string | null;
+  secondSize: string | null;
+};
 export type Note = {
   supplier: string;
   page: string;
