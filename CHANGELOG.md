@@ -24,3 +24,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The one holdout run and its score: all pass marks met.
 - All 60 products in the shop or the review desk.
 - Clearer duplicate review, shop counts, full-size page links and a table scroll hint, after a visual review.
+- Case study.

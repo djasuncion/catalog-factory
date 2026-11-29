@@ -2,7 +2,7 @@
 
 Turns messy supplier files into a clean store catalog.
 
-**Status:** in development. The one run on the unseen pages met all pass marks; see the report screen.
+**Status:** V1 built, not deployed. See [the report](docs/REPORT.md) for scores and limits.
 
 ## Problem
 Supplier PDFs and photos are inconsistent, so building a catalog takes days.
