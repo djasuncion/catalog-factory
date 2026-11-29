@@ -7,13 +7,13 @@ export type Description = Sentence[];
 // An allowlist: a list of banned words can never cover every claim. Besides these plain words,
 // a sentence may use only the words of the values it lists.
 const PLAIN_WORDS = new Set(
-  "a an and are as at be by each for has have in is it its of on or that the this to with size sized sizes measures measuring measure dimensions pack packs packed quantity piece pieces sold supplied comes contains holds made finish finished material load rating rated rate rates supplier maximum per price priced unit product item".split(
+  "a an and are as at be by each holds for has have in is it its of on or that the this to with size sized sizes measures measuring measure dimensions pack packs packed quantity piece pieces sold supplied comes contains made finish finished material supplier product item".split(
     " ",
   ),
 );
 // Spelled numbers may only restate the pack quantity.
 const NUMBER_WORDS: Record<string, number> = {
-  one: 1, single: 1, two: 2, pair: 2, pairs: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8,
+  one: 1, single: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8,
   nine: 9, ten: 10, eleven: 11, twelve: 12, dozen: 12,
 };
 
@@ -35,21 +35,8 @@ const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const phrase = (text: string) => new RegExp(`(?<![A-Za-z0-9.])${escape(text)}(?![0-9]|\\.[0-9])`, "gi");
 
 // The words are allowed, but these arrangements of them say something no value does.
-function meaningProblem(text: string, fields: FieldName[], values: Partial<FieldValues>): string | null {
+function meaningProblem(text: string, values: Partial<FieldValues>): string | null {
   const lower = text.toLowerCase();
-  if (fields.includes("unitPrice")) {
-    const price = written("unitPrice", values);
-    for (const match of lower.matchAll(phrase(price))) {
-      const before = lower.slice(0, match.index);
-      const after = lower.slice(match.index + price.length);
-      if (!/^ (each|per (piece|item))\b/.test(after) && !/unit price (is |of )?$/.test(before)) {
-        return "A price must be stated as the price of one piece";
-      }
-    }
-  }
-  if (fields.includes("loadRating") && /\b(each|per|pieces?)\b|\bpack (is |are )?(rated|holds)\b/.test(lower)) {
-    return "The source does not say what the load rating applies to";
-  }
   if (/\bsize of (the |a |each )?pack\b|\bpack (size|measures)\b/.test(lower)) return "The size is of the item, not the pack";
   const { material, finish } = values;
   if (material && lower.includes(`${material.toLowerCase()} finish`) && !finish?.toLowerCase().includes(material.toLowerCase())) {
@@ -61,18 +48,27 @@ function meaningProblem(text: string, fields: FieldName[], values: Partial<Field
   return null;
 }
 
+// "load rating is 20 kg" standing alone: between the start, "and" or punctuation.
+const clause = (label: string, value: string) =>
+  new RegExp(`(?<=^|\\band |[,;:] )(?:the )?${label} is ${escape(value)}(?= and\\b|[,;]|\\.?$)`, "gi");
+
 function sentenceProblem({ text, fields }: Sentence, values: Partial<FieldValues>): string | null {
   if (!fields.length) return "A sentence lists no field";
   const missing = fields.find((f) => values[f] === undefined);
   if (missing) return `A sentence uses ${missing}, which this product does not publish`;
   if (/[.!?]\s+\S/.test(text.trim())) return "Each entry must be one sentence";
-  const meaning = meaningProblem(text, fields, values);
+  const meaning = meaningProblem(text, values);
   if (meaning) return meaning;
 
-  // A size, load or price is accepted only as the exact stored phrase, so no number or unit can be moved.
+  // A size is accepted only as the exact stored phrase. A price or load is accepted only in one fixed
+  // clause, because the source does not say what else it applies to.
   let rest = text;
-  for (const field of ["size", "loadRating", "unitPrice"] as const) {
-    if (fields.includes(field)) rest = rest.replace(phrase(written(field, values)), " , ");
+  if (fields.includes("size")) rest = rest.replace(phrase(written("size", values)), " , ");
+  for (const [field, label] of [
+    ["loadRating", "load rating"],
+    ["unitPrice", "unit price"],
+  ] as const) {
+    if (fields.includes(field)) rest = rest.replace(clause(label, written(field, values)), " , ");
   }
   const odd = /[^A-Za-z0-9 .,:;'()-]/.exec(rest);
   if (odd) return `"${odd[0]}" is not part of a listed value`;
