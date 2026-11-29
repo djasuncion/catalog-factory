@@ -13,10 +13,13 @@ test("the saved descriptions were written with the current prompt", () => {
   expect(run.promptHash).toBe(describePromptHash());
 });
 
-test("every publishable product has a current description that passes the rule, or the template", () => {
+test("every publishable product has a current saved description that passes the rule", () => {
+  expect(shop.length).toBeGreaterThan(20);
   for (const product of shop) {
-    const { sentences } = describeProduct(product.values, savedDescription(run, product));
-    expect(descriptionProblem(sentences, product.values), product.id).toBeNull();
+    const saved = savedDescription(run, product);
+    expect(saved, product.id).toBeDefined();
+    expect(descriptionProblem(saved!, product.values), product.id).toBeNull();
+    expect(describeProduct(product.values, saved).source).toBe("ai");
   }
 });
 
