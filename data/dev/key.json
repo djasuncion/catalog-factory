@@ -1,0 +1,2152 @@
+{
+  "products": [
+    {
+      "id": "d01",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3101-B",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Cabinet butt hinge",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "polished",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            50000,
+            38000
+          ],
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 385,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 8000,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3102-B",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Loose pin hinge",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "zinc",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            76000,
+            64000
+          ],
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 460,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 20000,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3110-K",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Double coat hook",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hook",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "cast iron",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            95000,
+            70000
+          ],
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 640,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 10000,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3111-K",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Robe hook",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hook",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "zinc alloy",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "chrome",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            45000,
+            40000
+          ],
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 525,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": "absent",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3120-H",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Bow handle",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "stainless steel",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "brushed",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            128000,
+            32000
+          ],
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": "hold",
+          "page": "quillmarsh-3.png",
+          "planted": "price"
+        },
+        "loadRating": {
+          "expected": 25000,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3121-H",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Cup pull",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "antique",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            90000,
+            35000
+          ],
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 615,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 15000,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3130-R",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Shelf bracket",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "white",
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            200000,
+            150000
+          ],
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 350,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 30000,
+          "page": "quillmarsh-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3131-R",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Folding bracket",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            300000,
+            160000
+          ],
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 1875,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 60000,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3103-B",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Strap hinge",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "galvanized",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": "hold",
+          "page": "quillmarsh-4.png",
+          "planted": "range"
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 980,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 40000,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3112-K",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Utility hook",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hook",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "hold",
+          "page": "quillmarsh-4.png",
+          "planted": "required"
+        },
+        "finish": {
+          "expected": "zinc",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            60000,
+            25000
+          ],
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 10,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 95,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 5000,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3122-H",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Bar handle",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "aluminum",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "satin",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            160000,
+            30000
+          ],
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 845,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 20000,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3132-R",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Corner brace",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "zinc",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": "hold",
+          "page": "quillmarsh-4.png",
+          "planted": "unit"
+        },
+        "packQuantity": {
+          "expected": 4,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 120,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 12000,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d13",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3104-B",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Flush hinge",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "absent",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            40000,
+            22000
+          ],
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 275,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 4000,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d14",
+      "supplier": "quillmarsh",
+      "fields": {
+        "sku": {
+          "expected": "QM-3123-H",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Ring pull",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "cast iron",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            55000,
+            55000
+          ],
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": "hold",
+          "page": "quillmarsh-4.png",
+          "planted": "conflict"
+        },
+        "unitPrice": {
+          "expected": 570,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 18000,
+          "page": "quillmarsh-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d15",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-210",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Butt hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "zinc",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            76200,
+            50800
+          ],
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 310,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 16000,
+          "page": "tobrun-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d16",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-211",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Tee hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            139700,
+            31750
+          ],
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 685,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 25000,
+          "page": "tobrun-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d17",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-212",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Pivot hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "satin",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            45000,
+            20000
+          ],
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 740,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 12000,
+          "page": "tobrun-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d18",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-213",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Piano hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "stainless steel",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "absent",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": "hold",
+          "page": "tobrun-3.png",
+          "planted": "unit"
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 1290,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": "absent",
+          "page": "tobrun-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d19",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-230",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Ceiling hook",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hook",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "white",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            57150,
+            19050
+          ],
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 4,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 145,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 15000,
+          "page": "tobrun-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d20",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-231",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Gate hook",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hook",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "zinc",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            150000,
+            12000
+          ],
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 320,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": "absent",
+          "page": "tobrun-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d21",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-232",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Cup hook",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hook",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "polished",
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            32000,
+            14000
+          ],
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 10,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 40,
+          "page": "tobrun-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": "hold",
+          "page": "tobrun-3.png",
+          "planted": "range"
+        }
+      }
+    },
+    {
+      "id": "d22",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-250",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Door pull",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "stainless steel",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "satin",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            203200,
+            31750
+          ],
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 1640,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 40000,
+          "page": "tobrun-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d23",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-251",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Drop handle",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "antique",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            75000,
+            40000
+          ],
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 890,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 10000,
+          "page": "tobrun-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d24",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-252",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Flush pull",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "zinc alloy",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            110000,
+            45000
+          ],
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": "hold",
+          "page": "tobrun-4.png",
+          "planted": "price"
+        },
+        "loadRating": {
+          "expected": 12000,
+          "page": "tobrun-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d25",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-270",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Angle bracket",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "galvanized",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            76200,
+            76200
+          ],
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 4,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 180,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 35000,
+          "page": "tobrun-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d26",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-271",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Joist bracket",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "galvanized",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            180000,
+            48000
+          ],
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 560,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 90000,
+          "page": "tobrun-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d27",
+      "supplier": "tobrun",
+      "fields": {
+        "sku": {
+          "expected": "T4-272",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Gallows bracket",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            250000,
+            200000
+          ],
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "tobrun-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": "hold",
+          "page": "tobrun-4.png",
+          "planted": "range"
+        },
+        "loadRating": {
+          "expected": 75000,
+          "page": "tobrun-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d28",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.410A",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Rising hinge",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "zinc",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            100000,
+            75000
+          ],
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 1150,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 30000,
+          "page": "ossenby-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d29",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.411A",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Parliament hinge",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "polished",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            102000,
+            152000
+          ],
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 1980,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": "hold",
+          "page": "ossenby-3.png",
+          "planted": "conflict"
+        }
+      }
+    },
+    {
+      "id": "d30",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "hold",
+          "page": "ossenby-3.png",
+          "planted": "duplicate"
+        },
+        "name": {
+          "expected": "hold",
+          "page": "ossenby-3.png",
+          "planted": "duplicate"
+        },
+        "category": {
+          "expected": "hook",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "stainless steel",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "brushed",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            80000,
+            30000
+          ],
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 480,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 8000,
+          "page": "ossenby-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d31",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "hold",
+          "page": "ossenby-3.png",
+          "planted": "duplicate"
+        },
+        "name": {
+          "expected": "hold",
+          "page": "ossenby-3.png",
+          "planted": "duplicate"
+        },
+        "category": {
+          "expected": "hook",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "stainless steel",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "brushed",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            80000,
+            30000
+          ],
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 480,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 8000,
+          "page": "ossenby-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d32",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.432C",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Bag hook",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hook",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "brass",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "satin",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            65000,
+            35000
+          ],
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 395,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 6000,
+          "page": "ossenby-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d33",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.450E",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Arch handle",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            140000,
+            28000
+          ],
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 510,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 22000,
+          "page": "ossenby-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d34",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.451E",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "T bar handle",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "stainless steel",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "satin",
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            192000,
+            35000
+          ],
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 860,
+          "page": "ossenby-3.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 28000,
+          "page": "ossenby-3.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d35",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.470G",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Heavy bracket",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "grey",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            350000,
+            230000
+          ],
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 1420,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 120000,
+          "page": "ossenby-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d36",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.471G",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Pipe bracket",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "cast iron",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "black",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            120000,
+            60000
+          ],
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": "hold",
+          "page": "ossenby-4.png",
+          "planted": "conflict"
+        },
+        "loadRating": {
+          "expected": "absent",
+          "page": "ossenby-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d37",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.452E",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Knuckle handle",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "handle",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "aluminum",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "absent",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": "hold",
+          "page": "ossenby-4.png",
+          "planted": "required"
+        },
+        "packQuantity": {
+          "expected": 1,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 655,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 14000,
+          "page": "ossenby-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d38",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "OS.412A",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "name": {
+          "expected": "Spring hinge",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "category": {
+          "expected": "hinge",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "brass plated",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            89000,
+            89000
+          ],
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 2,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 1345,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 24000,
+          "page": "ossenby-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d39",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "hold",
+          "page": "ossenby-4.png",
+          "planted": "duplicate"
+        },
+        "name": {
+          "expected": "hold",
+          "page": "ossenby-4.png",
+          "planted": "duplicate"
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "zinc",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            100000,
+            18000
+          ],
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 4,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 85,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 10000,
+          "page": "ossenby-4.png",
+          "planted": null
+        }
+      }
+    },
+    {
+      "id": "d40",
+      "supplier": "ossenby",
+      "fields": {
+        "sku": {
+          "expected": "hold",
+          "page": "ossenby-4.png",
+          "planted": "duplicate"
+        },
+        "name": {
+          "expected": "hold",
+          "page": "ossenby-4.png",
+          "planted": "duplicate"
+        },
+        "category": {
+          "expected": "bracket",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "material": {
+          "expected": "steel",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "finish": {
+          "expected": "galvanized",
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "size": {
+          "expected": [
+            150000,
+            20000
+          ],
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "packQuantity": {
+          "expected": 4,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "unitPrice": {
+          "expected": 110,
+          "page": "ossenby-4.png",
+          "planted": null
+        },
+        "loadRating": {
+          "expected": 12000,
+          "page": "ossenby-4.png",
+          "planted": null
+        }
+      }
+    }
+  ]
+}

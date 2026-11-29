@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "verify": "npm run lint && npm run typecheck && npm test && npm run build",
-    "score": "tsx scripts/score.ts"
+    "score": "tsx scripts/score.ts",
+    "pages": "tsx scripts/pages/render.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

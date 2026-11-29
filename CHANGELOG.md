@@ -10,3 +10,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Plan, task list and holdout subagent prompts in `tasks/`.
 - Project scaffold with `verify` and `score`.
 - Schemas and answer key loader.
+- Dev supplier pages and answer key.
