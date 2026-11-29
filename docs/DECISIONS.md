@@ -12,3 +12,4 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: All the spec's isolation flags work together with image input and a JSON schema. The schema adds one tool, StructuredOutput, which only returns the answer.
 2026-11-29: Added --setting-sources "" and --disable-slash-commands. With safe mode alone, user settings still gave the model a server-side advisor. The runner now fails on any other tool, any server tool block, or any second model. A canary file test did not leak.
 2026-11-29: Review fixes: the holdout needs a committed freeze file with matching hashes and a clean tree, and an attempt marker is written before the first call so it cannot be read twice.
+2026-11-29: Second review of the holdout gate found no serious issue. Its minor points are listed under Task 18.

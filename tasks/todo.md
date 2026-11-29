@@ -168,6 +168,7 @@ Depends on: 15, 16.
 Freeze merges first, then one run. Depends on: 17.
 
 - [ ] Freeze file merged before the run
+- [ ] Gate review follow-ups: freeze.json must list a fixed set of paths (prompts, schemas, runner, checks, limits); pass --untracked-files=normal; the retry error tells to commit the attempt marker, which is committed right after any attempt; handle child stdin errors
 - [ ] Run executed once, committed unchanged
 - [ ] Verify: `npm run score` passes. If not, leave the pull request open and report
 

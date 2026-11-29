@@ -12,3 +12,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Schemas and answer key loader.
 - Dev supplier pages and answer key.
 - Isolated AI page reader (`npm run read`).
+- Normalizers for money, size, load, quantity and text.
