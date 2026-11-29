@@ -38,6 +38,12 @@ const phrase = (text: string) => new RegExp(`(?<![A-Za-z0-9.])${escape(text)}(?!
 function meaningProblem(text: string, values: Partial<FieldValues>): string | null {
   const lower = text.toLowerCase();
   if (/\bsize of (the |a |each )?pack\b|\bpack (size|measures)\b/.test(lower)) return "The size is of the item, not the pack";
+  for (const field of ["material", "finish", "size"] as const) {
+    const own = written(field, values).toLowerCase();
+    for (const match of lower.matchAll(new RegExp(`\\b${field} is (?:an? )?`, "g"))) {
+      if (!own || !lower.slice(match.index + match[0].length).startsWith(own)) return `The ${field} is given as something else`;
+    }
+  }
   const { material, finish } = values;
   if (material && lower.includes(`${material.toLowerCase()} finish`) && !finish?.toLowerCase().includes(material.toLowerCase())) {
     return "The material is described as the finish";
@@ -48,9 +54,22 @@ function meaningProblem(text: string, values: Partial<FieldValues>): string | nu
   return null;
 }
 
-// "load rating is 20 kg" standing alone: between the start, "and" or punctuation.
-const clause = (label: string, value: string) =>
-  new RegExp(`(?<=^|\\band |[,;:] )(?:the )?${label} is ${escape(value)}(?= and\\b|[,;]|\\.?$)`, "gi");
+// The source does not say what a load or price applies to, so a sentence that states one may hold
+// nothing but fixed clauses, such as "Pack quantity is 2 and load rating is 20 kg."
+function figuresProblem(text: string, fields: FieldName[], values: Partial<FieldValues>): string | null {
+  const clauses = (
+    [
+      ["packQuantity", "pack quantity"],
+      ["loadRating", "load rating"],
+      ["unitPrice", "unit price"],
+    ] as const
+  )
+    .filter(([field]) => fields.includes(field))
+    .map(([field, label]) => `(?:the )?${label} is ${escape(written(field, values))}`)
+    .join("|");
+  const whole = new RegExp(`^(?:${clauses})(?:(?:, and |, | and )(?:${clauses}))*\\.?$`, "i");
+  return whole.test(text.trim()) ? null : "A load or price may only be stated in its fixed clause, on its own";
+}
 
 function sentenceProblem({ text, fields }: Sentence, values: Partial<FieldValues>): string | null {
   if (!fields.length) return "A sentence lists no field";
@@ -60,24 +79,19 @@ function sentenceProblem({ text, fields }: Sentence, values: Partial<FieldValues
   const meaning = meaningProblem(text, values);
   if (meaning) return meaning;
 
-  // A size is accepted only as the exact stored phrase. A price or load is accepted only in one fixed
-  // clause, because the source does not say what else it applies to.
+  if (fields.includes("loadRating") || fields.includes("unitPrice")) return figuresProblem(text, fields, values);
+
+  // A size is accepted only as the exact stored phrase, so no number or unit can be moved.
   let rest = text;
   if (fields.includes("size")) rest = rest.replace(phrase(written("size", values)), " , ");
-  for (const [field, label] of [
-    ["loadRating", "load rating"],
-    ["unitPrice", "unit price"],
-  ] as const) {
-    if (fields.includes(field)) rest = rest.replace(clause(label, written(field, values)), " , ");
-  }
   const odd = /[^A-Za-z0-9 .,:;'()-]/.exec(rest);
   if (odd) return `"${odd[0]}" is not part of a listed value`;
 
   const factWords = new Set(fields.flatMap((f) => wordsOf(written(f, values)).map(singular)));
-  // Units belong to the exact phrases above, never on their own.
+  // Units belong to the exact size phrase, never on their own.
   for (const unit of ["mm", "kg", "g", "x"]) factWords.delete(unit);
   const factNumbers = new Set(
-    fields.filter((f) => !["size", "loadRating", "unitPrice"].includes(f)).flatMap((f) => written(f, values).match(/\d+/g) ?? []),
+    fields.filter((f) => f !== "size").flatMap((f) => written(f, values).match(/\d+/g) ?? []),
   );
 
   const loose = (rest.match(/\d+(?:\.\d+)?/g) ?? []).find((n) => !factNumbers.has(n));
