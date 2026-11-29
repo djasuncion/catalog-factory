@@ -7,7 +7,25 @@ import { readPromptHash, sha256 } from "./run";
 export const FREEZE_FILE = "data/freeze.json";
 export const ATTEMPT_FILE = "data/runs/holdout/attempt.json";
 
-// files covers the prompts, schemas, runner flags, checks and limits.
+// Everything that decides what is read, published or counted.
+export const REQUIRED_FROZEN = [
+  "scripts/read.ts",
+  "scripts/score.ts",
+  "src/core/checks.ts",
+  "src/core/cross.ts",
+  "src/core/key.ts",
+  "src/core/limits.ts",
+  "src/core/normalize.ts",
+  "src/core/pipeline.ts",
+  "src/core/schema.ts",
+  "src/core/scoring.ts",
+  "src/pipeline/claude.ts",
+  "src/pipeline/holdoutGate.ts",
+  "src/pipeline/readPrompt.ts",
+  "src/pipeline/run.ts",
+  "src/pipeline/scoreSet.ts",
+];
+
 export const freezeSchema = z.strictObject({
   readPromptHash: z.string(),
   files: z.record(z.string(), z.string()).refine((f) => Object.keys(f).length > 0, { error: "no frozen files" }),
@@ -21,6 +39,11 @@ export function freezeProblem(root: string): string | null {
     return "The holdout runs only after the freeze file is committed";
   }
   if (git("status", "--porcelain").trim()) return "The working tree has uncommitted changes";
+  return frozenProblem(root);
+}
+
+// The hash comparison alone, which the score command repeats on every run.
+export function frozenProblem(root: string): string | null {
   let freeze;
   try {
     freeze = freezeSchema.parse(JSON.parse(readFileSync(join(root, FREEZE_FILE), "utf8")));
@@ -28,6 +51,8 @@ export function freezeProblem(root: string): string | null {
     return "The freeze file is malformed";
   }
   if (freeze.readPromptHash !== readPromptHash()) return "The reader prompt, model or schema changed after the freeze";
+  const unlisted = REQUIRED_FROZEN.find((file) => !(file in freeze.files));
+  if (unlisted) return `The freeze file does not list ${unlisted}`;
   for (const [file, hash] of Object.entries(freeze.files)) {
     let actual: string;
     try {
@@ -39,6 +64,8 @@ export function freezeProblem(root: string): string | null {
   }
   return null;
 }
+
+export const freezeFileHash = (root: string) => hashSource(readFileSync(join(root, FREEZE_FILE), "utf8"));
 
 // Line endings differ between Windows and CI checkouts.
 export const hashSource = (text: string) => sha256(text.replace(/\r\n/g, "\n"));

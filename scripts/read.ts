@@ -1,7 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { readPageSchema } from "../src/core/schema";
-import { claimAttempt, freezeProblem } from "../src/pipeline/holdoutGate";
+import { claimAttempt, freezeFileHash, freezeProblem } from "../src/pipeline/holdoutGate";
 import { runClaude, userMessage } from "../src/pipeline/claude";
 import { READ_MODEL, READ_SYSTEM_PROMPT, READ_USER_TEXT } from "../src/pipeline/readPrompt";
 import { type ReadPageRun, type ReadRun, readJsonSchema, readPromptHash, sha256 } from "../src/pipeline/run";
@@ -19,6 +19,8 @@ if (set === "holdout") {
   const problem = freezeProblem(".") ?? claimAttempt(".", { date: today, pipelineCommit: commit });
   if (problem) throw new Error(problem);
 }
+// Taken before any page is read.
+const freezeHash = set === "holdout" ? freezeFileHash(".") : undefined;
 
 const files = (await readdir(FOLDERS[set])).filter((f) => f.endsWith(".png") && (!only || f === only)).sort();
 if (!files.length) throw new Error("No page images found");
@@ -40,6 +42,7 @@ const result: ReadRun = {
   model: READ_MODEL,
   promptHash: readPromptHash(),
   pipelineCommit: commit,
+  ...(freezeHash ? { freezeHash } : {}),
   date: today,
   pages,
 };

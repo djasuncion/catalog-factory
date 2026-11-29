@@ -17,3 +17,4 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Similar names means at least half of the words are shared.
 2026-11-29: Replaces the earlier edit rule: an edit that disagrees with a printed pack price or second size needs the person to confirm it.
 2026-11-29: One SKU under similar names is one product listed twice, so differing values are held as conflicts. Sizes within 1 mm count as the same for duplicates. Different hardware that shares half its name words is still held, because a person deciding is the safe side.
+2026-11-29: Score fixes from review. A holdout run records the freeze it was read under, the freeze must list every file that decides reading, publishing or counting, the key must have the shape the spec requires, and a row only matches a key product by SKU, name or most given values. A missing dev run fails the score from the pull request that adds the run.

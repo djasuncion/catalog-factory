@@ -19,6 +19,8 @@ export const readRunSchema = z.strictObject({
   model: z.string(),
   promptHash: z.string(),
   pipelineCommit: z.string(),
+  // Holdout only: the freeze file as it was when the pages were read.
+  freezeHash: z.string().optional(),
   date: z.string(),
   pages: z.array(z.strictObject({ file: z.string(), inputHash: z.string(), result: readPageSchema })),
 });
