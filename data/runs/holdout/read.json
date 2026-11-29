@@ -1,0 +1,1184 @@
+{
+  "set": "holdout",
+  "model": "claude-sonnet-5-5",
+  "promptHash": "9cba8ead98e9874f28ac34a6e648c8c0ee9d7c186a10fcc781d9666f3aa06df0",
+  "pipelineCommit": "f5bfc72dcad749bd4f0108e18fee0a2ca6b2ddcb",
+  "freezeHash": "e5d0850ec11bce0db483400f813f12f5f6c8004afe2f49a4aec18b98c011d47f",
+  "date": "2026-11-29",
+  "pages": [
+    {
+      "file": "ossenby-1.png",
+      "inputHash": "9613814ca69b6c28ab70a4cf4acbd84b1413cf122de50606eb42636c72719dbc",
+      "result": {
+        "rows": [
+          {
+            "fields": {
+              "sku": {
+                "raw": "OS.214A",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Butterfly hinge",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "hinge",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "solid brass",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "antique",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "50 x 38 mm",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              },
+              "unitPrice": null,
+              "loadRating": {
+                "raw": "6 kg",
+                "quote": "OS.214A | Butterfly hinge | hinge | solid brass | antique | 50 x 38 mm | 2 | 6 kg",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": null,
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "OS.229C",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Continuous hinge",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "hinge",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "stainless steel",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "polished",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "180 x 40 mm",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "1",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$9.60",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "22 kg",
+                "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$9.60",
+              "quote": "OS.229C | Continuous hinge | hinge | stainless steel | polished | 180 x 40 mm | 1 | $9.60 | $9.60 | 22 kg",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "OS.451D",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Arched pull handles",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "handle",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "aluminum",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "anodized",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "160 x 32 mm",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$5.10",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "20 kg",
+                "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$10.20",
+              "quote": "OS.451D | Arched pull handles | handle | aluminum | anodized | 160 x 32 mm | 2 | $5.10 | $10.20 | 20 kg",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          }
+        ],
+        "notes": [
+          {
+            "quote": "OS.229C: max load 35 kg.",
+            "skus": [
+              "OS.229C"
+            ],
+            "field": "loadRating",
+            "raw": "35 kg"
+          }
+        ]
+      }
+    },
+    {
+      "file": "ossenby-2.png",
+      "inputHash": "1d98fbae13f0425fde1c5238138996637bb9f1fb4c69bd405b4c00ab9fc33162",
+      "result": {
+        "rows": [
+          {
+            "fields": {
+              "sku": {
+                "raw": "OS.468F",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Robe hook",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "hook",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "zinc alloy",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "polished",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "60 x 45 mm",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$96.00",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "8",
+                "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$192.00",
+              "quote": "OS.468F | Robe hook | hook | zinc alloy | polished | 60 x 45 mm | 2 | $96.00 | $192.00 | 8",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "OS.702H",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Folding bracket",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "bracket",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "stainless steel",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "brushed",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "300 x 165 mm",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$14.25",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "60 kg",
+                "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$28.05",
+              "quote": "OS.702H | Folding bracket | bracket | stainless steel | brushed | 300 x 165 mm | 2 | $14.25 | $28.05 | 60 kg",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "OS.716J",
+                "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Corner bracket",
+                "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "bracket",
+                "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "mild steel",
+                "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "black",
+                "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+                "certainty": "clear"
+              },
+              "size": null,
+              "packQuantity": {
+                "raw": "4",
+                "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$1.60",
+                "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+                "certainty": "clear"
+              },
+              "loadRating": null
+            },
+            "packPrice": {
+              "raw": "$6.40",
+              "quote": "OS.716J | Corner bracket | bracket | mild steel | black | 4 | $1.60 | $6.40",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          }
+        ],
+        "notes": [
+          {
+            "quote": "Screws are not included.",
+            "skus": [],
+            "field": null,
+            "raw": null
+          }
+        ]
+      }
+    },
+    {
+      "file": "quillmarsh-1.png",
+      "inputHash": "5a9b5e6f5219840a1bc953282fa717f9bbdef9eaf5f12b38b680426cda1d86ca",
+      "result": {
+        "rows": [
+          {
+            "fields": {
+              "sku": {
+                "raw": "QM-3107-S",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Loose pin hinge",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "hinge",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "stainless steel",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "brushed",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "90 x 64 mm",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$2.85",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "18 kg",
+                "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$5.70",
+              "quote": "QM-3107-S | Loose pin hinge | hinge | stainless steel | brushed | 90 x 64 mm | 2 | 18 kg | $2.85 | $5.70",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "QM-3122-B",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Cranked cabinet hinge",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "hinge",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "zinc alloy",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "black",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "58 x 42 mm",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "4",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$1.95",
+                "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+                "certainty": "clear"
+              },
+              "loadRating": null
+            },
+            "packPrice": {
+              "raw": "$8.20",
+              "quote": "QM-3122-B | Cranked cabinet hinge | hinge | zinc alloy | black | 58 x 42 mm | 4 |  | $1.95 | $8.20",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "QM-5204-N",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Double coat hook",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "hook",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "solid brass",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "satin",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "85 x 38 mm",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "1",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$6.40",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "9 kg",
+                "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$6.40",
+              "quote": "QM-5204-N | Double coat hook | hook | solid brass | satin | 85 x 38 mm | 1 | 9 kg | $6.40 | $6.40",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "QM-5219-W",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Rail hook",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "hook",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "mild steel",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "white",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "620 x 30 mm",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "10",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$1.15",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "6 kg",
+                "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$11.50",
+              "quote": "QM-5219-W | Rail hook | hook | mild steel | white | 620 x 30 mm | 10 | 6 kg | $1.15 | $11.50",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          }
+        ],
+        "notes": [
+          {
+            "quote": "Supplied boxed, without screws.",
+            "skus": [],
+            "field": null,
+            "raw": null
+          }
+        ]
+      }
+    },
+    {
+      "file": "quillmarsh-2.png",
+      "inputHash": "c05b6852a87e21c7f543d7940d4c540b3652755bed76a4072841defe753c1164",
+      "result": {
+        "rows": [
+          {
+            "fields": {
+              "sku": {
+                "raw": "QM-7330-K",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Arched pull handle",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "handle",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "aluminum",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "anodized",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "160 x 32 mm",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$5.25",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "20 kg",
+                "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$10.50",
+              "quote": "QM-7330-K | Arched pull handle | handle | aluminum | anodized | 160 x 32 mm | 2 | 20 kg | $5.25 | $10.50",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "QM-7348-P",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Bow handle",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "handle",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              },
+              "material": null,
+              "finish": {
+                "raw": "polished",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "128 x 28 mm",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$3.60",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "15 kg",
+                "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$7.20",
+              "quote": "QM-7348-P | Bow handle | handle |  | polished | 128 x 28 mm | 2 | 15 kg | $3.60 | $7.20",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "QM-9016-G",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Shelf bracket",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "bracket",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "mild steel",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "galvanized",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "200 x 150 mm",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$4.75",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "45 kg",
+                "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$9.50",
+              "quote": "QM-9016-G | Shelf bracket | bracket | mild steel | galvanized | 200 x 150 mm | 2 | 45 kg | $4.75 | $9.50",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          }
+        ],
+        "notes": [
+          {
+            "quote": "QM-9016-G: finish powder coated.",
+            "skus": [
+              "QM-9016-G"
+            ],
+            "field": "finish",
+            "raw": "powder coated"
+          },
+          {
+            "quote": "QM-5204-N: unit price $7.10.",
+            "skus": [
+              "QM-5204-N"
+            ],
+            "field": "unitPrice",
+            "raw": "$7.10"
+          }
+        ]
+      }
+    },
+    {
+      "file": "tobrun-1.png",
+      "inputHash": "541d1554da8e8fb82068b2a362f57ff6d7c9530e2caf2b869a2494a6f96d11c0",
+      "result": {
+        "rows": [
+          {
+            "fields": {
+              "sku": {
+                "raw": "T4-118",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Strap hinge",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "Hinge",
+                "quote": "Hinge",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "mild steel",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "zinc plated",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "6 x 1 1/2 in",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$3.30",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "25 kg",
+                "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$6.60",
+              "quote": "T4-118 | Strap hinge | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "T4 118",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Strap hinges",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "Hinge",
+                "quote": "Hinge",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "mild steel",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "zinc plated",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "6 x 1 1/2 in",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "2",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$3.30",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "25 kg",
+                "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$6.60",
+              "quote": "T4 118 | Strap hinges | mild steel | zinc plated | 6 x 1 1/2 in | 2 | 25 kg | $3.30 | $6.60",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "T4-263",
+                "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Cup hook",
+                "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "Hook",
+                "quote": "Hook",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "solid brass",
+                "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+                "certainty": "clear"
+              },
+              "finish": null,
+              "size": {
+                "raw": "1 x 1/2 in",
+                "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "20",
+                "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$0.45",
+                "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "1.5 kg",
+                "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$9.00",
+              "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+              "certainty": "clear"
+            },
+            "secondSize": {
+              "raw": "25.4 x 12.7 mm",
+              "quote": "T4-263 | Cup hook | solid brass |  | 1 x 1/2 in (25.4 x 12.7 mm) | 20 | 1.5 kg | $0.45 | $9.00",
+              "certainty": "clear"
+            }
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "T4-307",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Ceiling hook",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "Hook",
+                "quote": "Hook",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "mild steel",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "black",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "2 1/2 x 1 in",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "6",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$1.20",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "900 kg",
+                "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$7.20",
+              "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+              "certainty": "clear"
+            },
+            "secondSize": {
+              "raw": "71.5 x 25.4 mm",
+              "quote": "T4-307 | Ceiling hook | mild steel | black | 2 1/2 x 1 in (71.5 x 25.4 mm) | 6 | 900 kg | $1.20 | $7.20",
+              "certainty": "clear"
+            }
+          }
+        ],
+        "notes": [
+          {
+            "quote": "Trade terms apply.",
+            "skus": [],
+            "field": null,
+            "raw": null
+          }
+        ]
+      }
+    },
+    {
+      "file": "tobrun-2.png",
+      "inputHash": "567b6f13e09e96946eb96b9558feefc5651352aa7309c22e63afce44fbf7b097",
+      "result": {
+        "rows": [
+          {
+            "fields": {
+              "sku": {
+                "raw": "T4-440",
+                "quote": "T4-440 | Flush handle | stainless steel | satin | 12,5 x 4,5 cm | $7.90",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Flush handle",
+                "quote": "T4-440 | Flush handle | stainless steel | satin | 12,5 x 4,5 cm | $7.90",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "Handle",
+                "quote": "Handle",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "stainless steel",
+                "quote": "T4-440 | Flush handle | stainless steel | satin | 12,5 x 4,5 cm | $7.90",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "satin",
+                "quote": "T4-440 | Flush handle | stainless steel | satin | 12,5 x 4,5 cm | $7.90",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "12,5 x 4,5 cm",
+                "quote": "T4-440 | Flush handle | stainless steel | satin | 12,5 x 4,5 cm | $7.90",
+                "certainty": "clear"
+              },
+              "packQuantity": null,
+              "unitPrice": {
+                "raw": "$7.90",
+                "quote": "T4-440 | Flush handle | stainless steel | satin | 12,5 x 4,5 cm | $7.90",
+                "certainty": "clear"
+              },
+              "loadRating": null
+            },
+            "packPrice": null,
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "T4-512",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Gusset bracket",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "Bracket",
+                "quote": "Bracket",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "mild steel",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              },
+              "finish": {
+                "raw": "white",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              },
+              "size": {
+                "raw": "90 x 70",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "4",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$2.15",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "30 kg",
+                "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$8.60",
+              "quote": "T4-512 | Gusset bracket | mild steel | white | 90 x 70 | 4 | 30 kg | $2.15 | $8.60",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          },
+          {
+            "fields": {
+              "sku": {
+                "raw": "T4-538",
+                "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+                "certainty": "clear"
+              },
+              "name": {
+                "raw": "Angle bracket",
+                "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+                "certainty": "clear"
+              },
+              "category": {
+                "raw": "Bracket",
+                "quote": "Bracket",
+                "certainty": "clear"
+              },
+              "material": {
+                "raw": "aluminum",
+                "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+                "certainty": "clear"
+              },
+              "finish": null,
+              "size": {
+                "raw": "4 x 3 in",
+                "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+                "certainty": "clear"
+              },
+              "packQuantity": {
+                "raw": "8",
+                "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+                "certainty": "clear"
+              },
+              "unitPrice": {
+                "raw": "$0.00",
+                "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+                "certainty": "clear"
+              },
+              "loadRating": {
+                "raw": "18 kg",
+                "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+                "certainty": "clear"
+              }
+            },
+            "packPrice": {
+              "raw": "$0.00",
+              "quote": "T4-538 | Angle bracket | aluminum | 4 x 3 in | 8 | 18 kg | $0.00 | $0.00",
+              "certainty": "clear"
+            },
+            "secondSize": null
+          }
+        ],
+        "notes": [
+          {
+            "quote": "T4-538: material mild steel.",
+            "skus": [
+              "T4-538"
+            ],
+            "field": "material",
+            "raw": "mild steel"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -147,7 +147,148 @@
     },
     {
       "set": "holdout",
-      "status": "not run"
+      "status": "scored",
+      "date": "2026-11-29",
+      "model": "claude-sonnet-5-5",
+      "passed": true,
+      "marks": [
+        {
+          "id": "right",
+          "label": "Right, over clean fields",
+          "count": 155,
+          "of": 155,
+          "limit": "at least 90%",
+          "pass": true
+        },
+        {
+          "id": "wrong",
+          "label": "Wrong, over all fields",
+          "count": 0,
+          "of": 180,
+          "limit": "at most 2%",
+          "pass": true
+        },
+        {
+          "id": "wrongPrices",
+          "label": "Wrong prices published",
+          "count": 0,
+          "of": null,
+          "limit": "0",
+          "pass": true
+        },
+        {
+          "id": "plantedHeld",
+          "label": "Planted problems held",
+          "count": 25,
+          "of": 25,
+          "limit": "at least 95%",
+          "pass": true
+        },
+        {
+          "id": "cleanHeld",
+          "label": "Clean fields wrongly held",
+          "count": 0,
+          "of": 155,
+          "limit": "at most 10%",
+          "pass": true
+        }
+      ],
+      "score": {
+        "all": {
+          "right": 155,
+          "wrong": 0,
+          "blank": 25,
+          "total": 180
+        },
+        "clean": {
+          "right": 155,
+          "held": 0,
+          "total": 155
+        },
+        "planted": {
+          "held": 25,
+          "total": 25
+        },
+        "wrongPrices": 0,
+        "invented": 0,
+        "extraRows": 0,
+        "byField": {
+          "sku": {
+            "right": 16,
+            "wrong": 0,
+            "blank": 4,
+            "total": 20
+          },
+          "name": {
+            "right": 16,
+            "wrong": 0,
+            "blank": 4,
+            "total": 20
+          },
+          "category": {
+            "right": 20,
+            "wrong": 0,
+            "blank": 0,
+            "total": 20
+          },
+          "material": {
+            "right": 18,
+            "wrong": 0,
+            "blank": 2,
+            "total": 20
+          },
+          "finish": {
+            "right": 19,
+            "wrong": 0,
+            "blank": 1,
+            "total": 20
+          },
+          "size": {
+            "right": 16,
+            "wrong": 0,
+            "blank": 4,
+            "total": 20
+          },
+          "packQuantity": {
+            "right": 19,
+            "wrong": 0,
+            "blank": 1,
+            "total": 20
+          },
+          "unitPrice": {
+            "right": 14,
+            "wrong": 0,
+            "blank": 6,
+            "total": 20
+          },
+          "loadRating": {
+            "right": 17,
+            "wrong": 0,
+            "blank": 3,
+            "total": 20
+          }
+        },
+        "bySupplier": {
+          "quillmarsh": {
+            "right": 56,
+            "wrong": 0,
+            "blank": 7,
+            "total": 63
+          },
+          "tobrun": {
+            "right": 53,
+            "wrong": 0,
+            "blank": 10,
+            "total": 63
+          },
+          "ossenby": {
+            "right": 46,
+            "wrong": 0,
+            "blank": 8,
+            "total": 54
+          }
+        }
+      }
     }
   ]
 }
