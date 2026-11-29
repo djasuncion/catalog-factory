@@ -69,8 +69,8 @@ beforeEach(() => (root = mkdtempSync(join(tmpdir(), "cf-score-"))));
 afterEach(() => rmSync(root, { recursive: true, force: true }));
 
 describe("score command states", () => {
-  test("no saved run is not run", () => {
-    expect(report(scoreSet(root, "dev"))).toBe("dev: not run");
+  test("a missing holdout run is not run, and a missing dev run is broken", () => {
+    expect(report(scoreSet(root, "dev"))).toBe("dev: BROKEN. The saved dev run is missing");
     expect(report(scoreSet(root, "holdout"))).toBe("holdout: not run");
   });
 

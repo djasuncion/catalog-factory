@@ -17,3 +17,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Duplicate and conflict checks.
 - Publish rule and review decisions.
 - `npm run score` scores saved runs against the answer keys.
+- First saved dev run, checked by tests.

@@ -54,6 +54,8 @@ export function scoreSet(root: string, set: SetName): SetResult {
     if (set === "holdout" && existsSync(join(root, ATTEMPT_FILE))) {
       return { set, status: "broken", error: "A holdout attempt is recorded but no run was saved" };
     }
+    // Reading exists, so the dev run is required from here on.
+    if (set === "dev") return { set, status: "broken", error: "The saved dev run is missing" };
     return { set, status: "not run" };
   }
   if (set === "holdout") {
