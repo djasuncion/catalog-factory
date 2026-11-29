@@ -1,6 +1,8 @@
 import { describe, expect, test } from "vitest";
 import devDescribe from "../../data/runs/dev/describe.json";
 import devRead from "../../data/runs/dev/read.json";
+import holdoutDescribe from "../../data/runs/holdout/describe.json";
+import holdoutRead from "../../data/runs/holdout/read.json";
 import recorded from "../../data/runs/decisions.json";
 import { LIMITS } from "../../src/core/limits";
 import type { Decision } from "../../src/core/pipeline";
@@ -13,7 +15,10 @@ import { parseRoute } from "../../src/site/router";
 import { filterShop } from "../../src/site/search";
 import { loadDecisions, saveDecisions } from "../../src/site/storage";
 
-const runs: Run[] = [{ read: devRead as ReadRun, describe: devDescribe as DescribeRun }];
+const runs: Run[] = [
+  { read: devRead as ReadRun, describe: devDescribe as DescribeRun },
+  { read: holdoutRead as ReadRun, describe: holdoutDescribe as DescribeRun },
+];
 const base = buildBase(runs);
 const decisions = recorded.decisions as Decision[];
 const start = buildShop(base, decisions);
@@ -21,6 +26,31 @@ const start = buildShop(base, decisions);
 describe("the starting shop", () => {
   test("every recorded decision still applies", () => {
     expect(start.refused).toEqual([]);
+  });
+
+  test("all 60 products are accounted for, and joining the sets changes no result", () => {
+    expect(base.products).toHaveLength(60);
+    const apart = runs.flatMap((r) => buildBase([r]).products);
+    expect(base.products).toEqual(apart);
+  });
+
+  test("every published value has a source page the site ships", async () => {
+    const { PAGE_FILES, pageUrl } = await import("../../src/site/data");
+    for (const product of start.shop) {
+      for (const field of Object.values(product.fields)) {
+        if (field.status !== "accepted") continue;
+        expect(PAGE_FILES).toContain(field.page);
+        expect(pageUrl(field.page)).not.toBe("");
+        expect(field.quote.trim()).not.toBe("");
+      }
+    }
+  });
+
+  test("the site imports page images and never an answer key", async () => {
+    const { readdirSync, readFileSync } = await import("node:fs");
+    const files = readdirSync("src/site", { recursive: true, encoding: "utf8" }).filter((f) => /\.tsx?$/.test(f));
+    expect(files.length).toBeGreaterThan(10);
+    for (const file of files) expect(readFileSync(`src/site/${file}`, "utf8"), file).not.toMatch(/key\.json|core\/key/);
   });
 
   test("every product is in the shop or waiting for review", () => {

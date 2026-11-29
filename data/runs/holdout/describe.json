@@ -1,0 +1,94 @@
+{
+  "set": "holdout",
+  "model": "claude-sonnet-5-5",
+  "promptHash": "72f0fe169ada6075fe9ebc54c2d953ea6bb7ab1880dd53985ad5538d60c52366",
+  "pipelineCommit": "ec4f5aad2e304cd3109dffe663d00f6b4232e1c6",
+  "date": "2026-11-29",
+  "products": [
+    {
+      "id": "ossenby-1-r2",
+      "inputHash": "1100e9f1c8877101ee654a74fe2e1aafbf9f8a5969379650c2d1bebc2a699c3c",
+      "sentences": [
+        {
+          "text": "Continuous hinge in stainless steel with a polished finish, size 180 x 40 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 1.",
+          "fields": [
+            "packQuantity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-1-r1",
+      "inputHash": "2d8ec7d9f6951e5a0816cd6f102533beb3fef0bbc3f3df8f697d8963d538d2fa",
+      "sentences": [
+        {
+          "text": "Loose pin hinge in stainless steel with a brushed finish, size 90 x 64 mm.",
+          "fields": [
+            "name",
+            "material",
+            "finish",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 18 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quillmarsh-2-r3",
+      "inputHash": "7405552d8de90dbcb6ee2e859b41e4ceffc99213f14798fd19255ea253f3ac65",
+      "sentences": [
+        {
+          "text": "Shelf bracket in mild steel, size 200 x 150 mm.",
+          "fields": [
+            "name",
+            "material",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 2 and load rating is 45 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobrun-1-r3",
+      "inputHash": "65fef088c06336bc72dddce8e897d65956c03c203cf13ae9cefe968deeb978d6",
+      "sentences": [
+        {
+          "text": "Cup hook in solid brass, size 25.4 x 12.7 mm.",
+          "fields": [
+            "name",
+            "material",
+            "size"
+          ]
+        },
+        {
+          "text": "Pack quantity is 20 and load rating is 1.5 kg.",
+          "fields": [
+            "packQuantity",
+            "loadRating"
+          ]
+        }
+      ]
+    }
+  ]
+}
