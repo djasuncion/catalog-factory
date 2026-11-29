@@ -21,6 +21,11 @@ export function freezeProblem(root: string): string | null {
     return "The holdout runs only after the freeze file is committed";
   }
   if (git("status", "--porcelain").trim()) return "The working tree has uncommitted changes";
+  return frozenProblem(root);
+}
+
+// The hash comparison alone, which the score command repeats on every run.
+export function frozenProblem(root: string): string | null {
   let freeze;
   try {
     freeze = freezeSchema.parse(JSON.parse(readFileSync(join(root, FREEZE_FILE), "utf8")));
